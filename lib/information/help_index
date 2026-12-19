@@ -27192,12 +27192,18 @@ restricted to staff.
 Rapier and Dirk
 This passive innate belongs to Swashbucklers, Mercenaries and Thieves.
 Its weapon condition requires a sword in your primary hand and a dirk
-in your secondary hand. A sword alone does not satisfy it.
+in your secondary hand. A sword is a long sword or short sword; a dirk
+is a dagger or a one-handed short sword. A sword alone does not satisfy
+it. Names can mislead, so type 'examine <weapon>' to see its type.
+Thieves should use a short sword as the sword. Their 1h slashing counts
+only for short swords, so a long sword meets this condition but attacks
+at a rating of 0.
 Under the current rules, the condition increases applicable physical
 damage dealt by 10 percent and reduces applicable physical damage
-received by 10 percent. It can also allow an off-hand counterattack
-against your current non-dragon opponent while you are standing and
-able to fight. Counterattacks are chances, not guarantees.
+received by 10 percent. When you parry an attack from your current
+non-dragon opponent while standing, it can turn the parry into a
+counterattack with your primary weapon. The chance grows with agility,
+wisdom and level. Counterattacks are chances, not guarantees.
 There is no activation command, mana cost or cooldown.
 #
 Deforest
@@ -29120,8 +29126,9 @@ using one poison vial and the ingredients. Apply a dose with
 #
 Rapier Dirk
 Read 'help rapier and dirk' for the passive sword-and-dirk innate.
-It requires a sword in the primary hand and a dirk in the secondary hand;
-a sword alone does not qualify. There is no separate activation command.
+It requires a sword in the primary hand and a dirk (a dagger or
+one-handed short sword) in the secondary hand; a sword alone does not
+qualify. There is no separate activation command.
 #
 Namesets
 Read 'help named equipment sets' for matching equipment, bonuses,

@@ -549,13 +549,21 @@ Skill, Practice
 #0
 
 1h slashing
-1h slashing - Last Edited: 2007-04-20 14:02:09 by Unknown
-=========================================================
-Skill that refers to a weapon you have wielded.  The proficiency increases by use or by buying the skill.  1h slashing is performed with one hand only.  A sword is typically a slashing weapon.
+1h slashing - Last Edited: 2026-12-18
+============================================================
+1h slashing is the weapon skill used when you attack with a one-handed axe,
+long sword, short sword or sickle. It improves with use and with training.
+
+A weapon's type, not its name, decides which skill it uses. Type
+'examine <weapon>' to see the type, for example "a silver scimitar with a
+mithril pommel is a longsword." Daggers use 1h piercing.
 
 ==See also==
 
-skill, practice
+* Skill
+* Practice
+* Rogue Thief
+* Rapier and Dirk
 
 #0
 
@@ -28468,7 +28476,7 @@ Requirements are registration values, not automatic learning or preparation. Bas
 #0
 
 Rogue Thief
-Rogue Thief - Last Edited: 2026-10-18
+Rogue Thief - Last Edited: 2026-12-18
 ============================================================
 Thief is a Rogue specialization. Selection requires level 30, an eligible race, an appropriate teacher, no existing specialization or secondary class, and an expired respecialization timer.
 
@@ -28477,6 +28485,16 @@ Thief is a Rogue specialization. Selection requires level 30, an eligible race, 
 &+W*&n &+BBarbarian&n, &+mDrow Elf&n, &+rDuergar&n, &+GGith&+Wyanki&n, &+GGoblin&n, &+cGrey Elf&n, &+yHalfling&n, &+CHuman&n,
   &+YDwarf&n, &+LOrc&n, &+MTie&+cfl&+ming&n, &+gTroll&n
 These permissions apply to an existing character; they do not enable a forbidden creation race/class combination. Server event settings can relax the race filter.
+
+==Class mechanics==
+
+Thieves gain 1h slashing at level 30, but it counts only for weapons whose
+type is short sword. Any other one-handed slashing weapon, such as a long
+sword or an axe, attacks at a rating of 0. Names can mislead: some scimitars
+and sabres are short swords and others are long swords, so type
+'examine <weapon>' to see a weapon's type. Daggers use 1h piercing. For
+rapier and dirk, wield a short sword in your primary hand and a dagger or
+short sword in your secondary hand.
 
 ==Skill changes==
 
@@ -28511,6 +28529,8 @@ Requirements are registration values, not automatic learning or preparation. Bas
 * Rogue Skills
 * Specialization
 * Unspecialization
+* Rapier and Dirk
+* 1h slashing
 
 #0
 
